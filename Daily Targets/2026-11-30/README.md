@@ -28,9 +28,9 @@ Challenge: <https://cssbattle.dev/play/vZUL2gpDIWTYD0imDvcJ>
   border-block:20px solid#8D3F63;
   margin:74 85 73;
 *{
-  margin:19;
+  margin:18 23 19;
   
-border-inline:90px solid #8D3F63;
+border-inline:93q solid #8D3F63;
   clip-path:shape(from 0 50% ,curve to 100% 50% with 50% -50%,curve to 1% 50% with 50% 153%,close)
 }
 }
@@ -45,9 +45,9 @@ border-inline:90px solid #8D3F63;
   border-block:20px solid#8D3F63;
   margin:74 85 73;
 *{
-  margin:19;
+  margin:18 23 19;
   
-border-inline:90px solid #8D3F63;
+border-inline:93q solid #8D3F63;
   clip-path:shape(from 0 50% ,curve to 100% 50% with 50% -50%,curve to 1% 50% with 50% 153%,close)
 }
 }
