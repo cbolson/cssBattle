@@ -303,7 +303,7 @@ Note - I have not yet complete all the challenges.
 <li><a href="./Daily%20Targets/2026-11-20/">Nov 20, 2026</a> (156 Characters)</li>
 <li><a href="./Daily%20Targets/2026-11-21/">Nov 21, 2026</a> (193 Characters)</li>
 <li><a href="./Daily%20Targets/2026-11-22/">Nov 22, 2026</a> (149 Characters)</li>
-<li><a href="./Daily%20Targets/2026-11-30/">Nov 30, 2026</a> (242 Characters)</li>
+<li><a href="./Daily%20Targets/2026-11-30/">Nov 30, 2026</a> (217 Characters)</li>
 </ul>
 </details>
 </li>

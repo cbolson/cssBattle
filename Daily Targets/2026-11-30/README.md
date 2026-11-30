@@ -22,33 +22,31 @@ Challenge: <https://cssbattle.dev/play/vZUL2gpDIWTYD0imDvcJ>
 ## Code
 
 ```html
-<style>
-&{
-  background:#0B1E41;
-  border-block:20px solid#8D3F63;
-  margin:74 85 73;
-*{
-  margin:17 22 19;
-  
-border-inline:93.4q solid #8D3F63;
-  clip-path:shape(from 0 50% ,curve to 100% 51% with 50% -51%,curve to 0% 53% with 50% 150%)
-}
-}
+<img><style>&{background:#0B1E41;border-block:20px solid#8D3F63;margin:74 85;height:113;>*{margin:-9 50-8;border-radius:9in 0;rotate:45deg;background:#8D3F63;*{background:#0B1E41;padding:5 50;margin:57 12;rotate:45deg
 ```
 
 ## Prettified code
 
 ```html
+<img>
 <style>
-&{
-  background:#0B1E41;
-  border-block:20px solid#8D3F63;
-  margin:74 85 73;
-*{
-  margin:17 22 19;
-  
-border-inline:93.4q solid #8D3F63;
-  clip-path:shape(from 0 50% ,curve to 100% 51% with 50% -51%,curve to 0% 53% with 50% 150%)
+& {
+  background: #0b1e41;
+  border-block: 20px solid #8d3f63;
+  margin: 74 85;
+  height: 113;
+  > * {
+    margin: -9 50 -8;
+    border-radius: 9in 0;
+    rotate: 45deg;
+    background: #8d3f63;
+    * {
+      background: #0b1e41;
+      padding: 5 50;
+      margin: 57 12;
+      rotate: 45deg;
+    }
+  }
 }
-}
+</style>
 ```
