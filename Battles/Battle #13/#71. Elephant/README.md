@@ -22,55 +22,62 @@ Challenge: <https://cssbattle.dev/play/71>
 ## Code
 
 ```html
-<p><img><h5><style>&{background:#998235;body{-webkit-box-reflect:right 140px;background:#0B2429;margin:60 270 60 50;box-shadow:inset 17px 0#1A4341}body,p,h5{border-radius:100%;height:180}p{height:180;margin:0-160 0 60;background:linear-gradient(90deg,#1A4341 90px,#0000 0)}img{padding:95;background:radial-gradient(1q at 100%100%,#0000 40px,#FFF 0 60px,#0000 0)-100px,radial-gradient(1q at top,#0B2429 10px,#998235 0 20px,#0000)-35px 90px}h5{scale:1;border-radius:9in;background:#0B2429;margin:-60-90 0 130
+<h1><p><dl><h1>
+<style>
+* {
+  margin: 1em;
+  --b: 9q, #0b2429 43q, #1a4341;
+  background: radial-gradient(4q var(--b)) -2% var(--a, /51%);
+}
+& > * {
+  margin: -32;
+  padding: 44 94;
+  --b: 9q, transparent 42q, #998235;
+  * {
+    height: 180;
+    border-radius: 2in;
+    --a:;
+  }
+  p {
+    --b: at top, transparent, 10q, #998235 0 5vw, #1a4341;
+    --a: 95q / 63q;
+    + * {
+      --b: at bottom, transparent 42q, #fff 0 63q, transparent;
+      --a: 74q;
+      margin: -69% 6;
+    }
+  }
+}
+</style>
 ```
 
 ## Prettified code
 
 ```html
-<p><img><h5>
+<h1><p><dl><h1>
 <style>
-& {
-  background: #998235;
-  body {
-    -webkit-box-reflect: right 140px;
-    background: #0b2429;
-    margin: 60 270 60 50;
-    box-shadow: inset 17px 0 #1a4341;
-  }
-  body,
-  p,
-  h5 {
-    border-radius: 100%;
+* {
+  margin: 1em;
+  --b: 9q, #0b2429 43q, #1a4341;
+  background: radial-gradient(4q var(--b)) -2% var(--a, /51%);
+}
+& > * {
+  margin: -32;
+  padding: 44 94;
+  --b: 9q, transparent 42q, #998235;
+  * {
     height: 180;
+    border-radius: 2in;
+    --a:;
   }
   p {
-    height: 180;
-    margin: 0 -160 0 60;
-    background: linear-gradient(90deg, #1a4341 90px, transparent 0);
-  }
-  img {
-    padding: 95;
-    background:
-      radial-gradient(
-          1Q at 100% 100%,
-          transparent 40px,
-          #fff 0 60px,
-          transparent 0
-        ) -100px,
-      radial-gradient(
-          1Q at top,
-          #0b2429 10px,
-          #998235 0 20px,
-          transparent
-        ) -35px
-        90px;
-  }
-  h5 {
-    scale: 1;
-    border-radius: 9in;
-    background: #0b2429;
-    margin: -60 -90 0 130;
+    --b: at top, transparent, 10q, #998235 0 5vw, #1a4341;
+    --a: 95q / 63q;
+    + * {
+      --b: at bottom, transparent 42q, #fff 0 63q, transparent;
+      --a: 74q;
+      margin: -69% 6;
+    }
   }
 }
 </style>
