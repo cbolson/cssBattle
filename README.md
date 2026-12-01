@@ -312,7 +312,7 @@ Note - I have not yet complete all the challenges.
 <summary><strong>December 2026 (1/1+)</strong></summary>
 
 <ul>
-<li><a href="./Daily%20Targets/2026-12-01/">Dec 1, 2026</a> (111 Characters)</li>
+<li><a href="./Daily%20Targets/2026-12-01/">Dec 1, 2026</a> (110 Characters)</li>
 </ul>
 </details>
 </li>
