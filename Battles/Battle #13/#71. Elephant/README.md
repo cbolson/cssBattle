@@ -26,7 +26,7 @@ Challenge: <https://cssbattle.dev/play/71>
 <style>
 * {
   margin: 1em;
-  --b: 9q, #0b2429 43q, #1a4341;
+  --b: 9q, #0b2429 40px, #1a4341;
   background: radial-gradient(4q var(--b)) -2% var(--a, /51%);
 }
 & > * {
@@ -39,7 +39,7 @@ Challenge: <https://cssbattle.dev/play/71>
     --a:;
   }
   p {
-    --b: at top, transparent, 10q, #998235 0 5vw, #1a4341;
+    --b: at top, transparent 10q, #998235 0 5vw, #1a4341;
     --a: 95q / 63q;
     + * {
       --b: at bottom, transparent 42q, #fff 0 63q, transparent;
@@ -58,7 +58,7 @@ Challenge: <https://cssbattle.dev/play/71>
 <style>
 * {
   margin: 1em;
-  --b: 9q, #0b2429 43q, #1a4341;
+  --b: 9q, #0b2429 40px, #1a4341;
   background: radial-gradient(4q var(--b)) -2% var(--a, /51%);
 }
 & > * {
@@ -71,7 +71,7 @@ Challenge: <https://cssbattle.dev/play/71>
     --a:;
   }
   p {
-    --b: at top, transparent, 10q, #998235 0 5vw, #1a4341;
+    --b: at top, transparent 10q, #998235 0 5vw, #1a4341;
     --a: 95q / 63q;
     + * {
       --b: at bottom, transparent 42q, #fff 0 63q, transparent;

@@ -6,12 +6,12 @@
   "battleId": "13",
   "battleGroup": "Battle #13",
   "challengeLabel": "#71. Elephant",
-  "battleTotalChallenges": null,
-  "battleStatus": null,
+  "battleTotalChallenges": 8,
+  "battleStatus": "finished",
   "dailyDateIso": null,
   "dailyDateLabel": null,
-  "submittedAt": "2026-12-01T19:31:58.072Z",
-  "score": 597.2,
-  "matchPct": 99.9,
+  "submittedAt": "2026-12-01T19:38:29.884Z",
+  "score": 603.51,
+  "matchPct": 100,
   "characterCount": 497
 }

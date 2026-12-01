@@ -117,7 +117,7 @@ Note - I have not yet complete all the challenges.
 </li>
 <li>
 <details>
-<summary><strong>Battle #13 (1)</strong></summary>
+<summary><strong>Battle #13 (1/8)</strong></summary>
 
 <ul>
 <li><a href="./Battles/Battle%20%2313/%2371.%20Elephant/">#71. Elephant</a> (497 Characters)</li>
