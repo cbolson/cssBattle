@@ -22,33 +22,7 @@ Challenge: <https://cssbattle.dev/play/71>
 ## Code
 
 ```html
-<h1><p><dl><h1>
-<style>
-* {
-  margin: 1em;
-  --b: 9q, #0b2429 40px, #1a4341;
-  background: radial-gradient(4q var(--b)) -2% var(--a, /51%);
-}
-& > * {
-  margin: -32;
-  padding: 44 94;
-  --b: 9q, transparent 42q, #998235;
-  * {
-    height: 180;
-    border-radius: 2in;
-    --a:;
-  }
-  p {
-    --b: at top, transparent 10q, #998235 0 5vw, #1a4341;
-    --a: 95q / 63q;
-    + * {
-      --b: at bottom, transparent 42q, #fff 0 63q, transparent;
-      --a: 74q;
-      margin: -69% 6;
-    }
-  }
-}
-</style>
+<h1><p><dl><h1><style>*{margin:1em;--b:9q,#0b2429 40px,#1a4341;background:radial-gradient(4q var(--b))-2%var(--a,/51%)}&>*{margin:-32;padding:44 94;--b:9q,#0000 42q,#998235;*{height:180;border-radius:2in;--a:}p{--b:at top,#0000 10q,#998235 0 5vw,#1a4341;--a:95q/63q;+*{--b:at bottom,#0000 42q,#fff 0 63q,#0000;--a:74q;margin:-69%6
 ```
 
 ## Prettified code
@@ -58,24 +32,24 @@ Challenge: <https://cssbattle.dev/play/71>
 <style>
 * {
   margin: 1em;
-  --b: 9q, #0b2429 40px, #1a4341;
-  background: radial-gradient(4q var(--b)) -2% var(--a, /51%);
+  --b: 9Q, #0b2429 40px, #1a4341;
+  background: radial-gradient(4Q var(--b)) -2% var(--a, /51%);
 }
 & > * {
   margin: -32;
   padding: 44 94;
-  --b: 9q, transparent 42q, #998235;
+  --b: 9Q, transparent 42Q, #998235;
   * {
     height: 180;
     border-radius: 2in;
     --a:;
   }
   p {
-    --b: at top, transparent 10q, #998235 0 5vw, #1a4341;
-    --a: 95q / 63q;
+    --b: at top, transparent 10Q, #998235 0 5vw, #1a4341;
+    --a: 95Q / 63Q;
     + * {
-      --b: at bottom, transparent 42q, #fff 0 63q, transparent;
-      --a: 74q;
+      --b: at bottom, transparent 42Q, #fff 0 63Q, transparent;
+      --a: 74Q;
       margin: -69% 6;
     }
   }
