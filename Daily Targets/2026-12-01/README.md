@@ -22,7 +22,7 @@ Challenge: <https://cssbattle.dev/play/47nRNMqhS0WnfqCHUX9W>
 ## Code
 
 ```html
-<style>&{margin:90 200 50 100;color:DCD281;box-shadow:inset 5in 0,5vw -5vw 0 5vw#323A6F,5pc -5vw 0 5vw,0 0 0 9in#B0BFDA
+<style>&{margin:90 50%50 100;color:DCD281;box-shadow:inset 5in 0,5vw -5vw 0 5vw#323A6F,5pc -5vw 0 5vw,0 0 0 9in#B0BFDA
 ```
 
 ## Prettified code
@@ -30,7 +30,7 @@ Challenge: <https://cssbattle.dev/play/47nRNMqhS0WnfqCHUX9W>
 ```html
 <style>
 & {
-  margin: 90 200 50 100;
+  margin: 90 50% 50 100;
   color: DCD281;
   box-shadow:
     inset 5in 0,
