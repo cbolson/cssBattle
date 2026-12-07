@@ -30,7 +30,7 @@ Challenge: <https://cssbattle.dev/play/q9ODXiCy42h07HPpCeqO>
 border: 60px dotted #605BA5;
   clip-path:
   
-polygon(50% -5%,105% 50%,50% 105%,-5% 50%)}
+polygon(50% -10q,155q 50%,50% 155q,-10q 50%)}
 }
 ```
 
@@ -45,6 +45,6 @@ polygon(50% -5%,105% 50%,50% 105%,-5% 50%)}
 border: 60px dotted #605BA5;
   clip-path:
   
-polygon(50% -5%,105% 50%,50% 105%,-5% 50%)}
+polygon(50% -10q,155q 50%,50% 155q,-10q 50%)}
 }
 ```
