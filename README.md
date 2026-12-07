@@ -315,7 +315,7 @@ Note - I have not yet complete all the challenges.
 <li><a href="./Daily%20Targets/2026-12-01/">Dec 1, 2026</a> (108 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-05/">Dec 5, 2026</a> (155 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-06/">Dec 6, 2026</a> (141 Characters)</li>
-<li><a href="./Daily%20Targets/2026-12-07/">Dec 7, 2026</a> (120 Characters)</li>
+<li><a href="./Daily%20Targets/2026-12-07/">Dec 7, 2026</a> (116 Characters)</li>
 </ul>
 </details>
 </li>

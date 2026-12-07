@@ -22,7 +22,7 @@ Challenge: <https://cssbattle.dev/play/q9ODXiCy42h07HPpCeqO>
 ## Code
 
 ```html
-<style>&{background:#ED6A9D;margin:73 123;*{border:64q dotted#605BA5;clip-path:polygon(50%-10q,155q 50%,50%155q,-10q 50%
+<style>&{background:#ED6A9D;margin:73 123;*{border:64q dotted#605BA5;clip-path:polygon(50%-6%,106%50%,50%106%,-6%50%
 ```
 
 ## Prettified code
@@ -34,7 +34,7 @@ Challenge: <https://cssbattle.dev/play/q9ODXiCy42h07HPpCeqO>
   margin: 73 123;
   * {
     border: 64Q dotted #605ba5;
-    clip-path: polygon(50% -10Q, 155Q 50%, 50% 155Q, -10Q 50%);
+    clip-path: polygon(50% -6%, 106% 50%, 50% 106%, -6% 50%);
   }
 }
 
