@@ -22,29 +22,21 @@ Challenge: <https://cssbattle.dev/play/q9ODXiCy42h07HPpCeqO>
 ## Code
 
 ```html
-<style>
-&{
-  background:#ED6A9D;
-  margin: 73 123;
-*{
-border: 60px dotted #605BA5;
-  clip-path:
-  
-polygon(50% -10q,155q 50%,50% 155q,-10q 50%)}
-}
+<style>&{background:#ED6A9D;margin:73 123;*{border:64q dotted#605BA5;clip-path:polygon(50%-10q,155q 50%,50%155q,-10q 50%
 ```
 
 ## Prettified code
 
 ```html
 <style>
-&{
-  background:#ED6A9D;
+& {
+  background: #ed6a9d;
   margin: 73 123;
-*{
-border: 60px dotted #605BA5;
-  clip-path:
-  
-polygon(50% -10q,155q 50%,50% 155q,-10q 50%)}
+  * {
+    border: 64Q dotted #605ba5;
+    clip-path: polygon(50% -10Q, 155Q 50%, 50% 155Q, -10Q 50%);
+  }
 }
+
+</style>
 ```
