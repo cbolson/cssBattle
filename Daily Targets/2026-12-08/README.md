@@ -31,11 +31,12 @@ Challenge: <https://cssbattle.dev/play/lNl7QoH5MMY4Q3hWlOAV>
     height: 50;
     
     border-inline: 80px solid #6159C6;
-  margin: 30 10;
+  margin: 25 10;
     *{
       border-block: 20px solid #6DBAB7;
-      margin: -10 30;
-      height: 20
+      margin: 0 30;
+      height: 20;
+      translate:0 -5px;
     }
 
 }
@@ -54,11 +55,12 @@ Challenge: <https://cssbattle.dev/play/lNl7QoH5MMY4Q3hWlOAV>
     height: 50;
     
     border-inline: 80px solid #6159C6;
-  margin: 30 10;
+  margin: 25 10;
     *{
       border-block: 20px solid #6DBAB7;
-      margin: -10 30;
-      height: 20
+      margin: 0 30;
+      height: 20;
+      translate:0 -5px;
     }
 }
 }
