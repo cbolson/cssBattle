@@ -22,27 +22,25 @@ Challenge: <https://cssbattle.dev/play/OqTtnB4HnzJQqI19AMe5>
 ## Code
 
 ```html
-<img><img b><img><style>&>*{background:radial-gradient(1q,#e38f66 115px,#62306d);*{margin:77-107-25%127;padding:65 15;background:radial-gradient(1q at 0 0,var(--a,#AA445F)32q,#0000)0 0/100%77%,radial-gradient(1q at 0 100%,var(--b,#F7EC7D)32q,#0000)0-53q;&[b]{--a:#F7EC7D;--b:#AA445F;scale:-1 1
+<p><p b><p><style>&{background:radial-gradient(1q,#e38f66 115px,#62306d);p{margin:85 127-65;height:30;background:radial-gradient(1q at 0 0,#aa445f 32q,#0000)0/25vw,radial-gradient(1q at 100%0,#f7ec7d 32q,#0000)45vw/25vw;&[b]{scale:-1;background-position:53q,32q
 ```
 
 ## Prettified code
 
 ```html
-<img><img b><img>
+<p><p b><p>
 <style>
-& > * {
+& {
   background: radial-gradient(1Q, #e38f66 115px, #62306d);
-  * {
-    margin: 77 -107 -25% 127;
-    padding: 65 15;
+  p {
+    margin: 85 127 -65;
+    height: 30;
     background:
-      radial-gradient(1Q at 0 0, var(--a, #aa445f) 32Q, transparent) 0 0 / 100%
-        77%,
-      radial-gradient(1Q at 0 100%, var(--b, #f7ec7d) 32Q, transparent) 0 -53Q;
+      radial-gradient(1Q at 0 0, #aa445f 32Q, transparent) 0 / 25vw,
+      radial-gradient(1Q at 100% 0, #f7ec7d 32Q, transparent) 45vw / 25vw;
     &[b] {
-      --a: #f7ec7d;
-      --b: #aa445f;
-      scale: -1 1;
+      scale: -1;
+      background-position: 53Q, 32Q;
     }
   }
 }
