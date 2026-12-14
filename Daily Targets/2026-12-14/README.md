@@ -22,7 +22,7 @@ Challenge: <https://cssbattle.dev/play/COFnmhXEA8srGbDzyA6f>
 ## Code
 
 ```html
-<style>&{background:radial-gradient(1q at 100%100%,#2F434E 50vh,#0000)-125px -75px space,radial-gradient(1q,#CF6939 125px,#F8B140
+<style>&{background:radial-gradient(1q at 100%100%,#2F434E 50vh,#0000)-132q -75px space,radial-gradient(1q,#CF6939 125px,#F8B140
 ```
 
 ## Prettified code
@@ -31,7 +31,7 @@ Challenge: <https://cssbattle.dev/play/COFnmhXEA8srGbDzyA6f>
 <style>
 & {
   background:
-    radial-gradient(1Q at 100% 100%, #2f434e 50vh, transparent) -125px -75px
+    radial-gradient(1Q at 100% 100%, #2f434e 50vh, transparent) -132Q -75px
       space,
     radial-gradient(1Q, #cf6939 125px, #f8b140);
 }
