@@ -187,7 +187,7 @@ Note - I have not yet complete all the challenges.
 </li>
 </ul>
 
-### Daily Targets (83)
+### Daily Targets (84)
 
 <ul>
 <li>
@@ -309,7 +309,7 @@ Note - I have not yet complete all the challenges.
 </li>
 <li>
 <details>
-<summary><strong>December 2026 (6/9+)</strong></summary>
+<summary><strong>December 2026 (7/14+)</strong></summary>
 
 <ul>
 <li><a href="./Daily%20Targets/2026-12-01/">Dec 1, 2026</a> (108 Characters)</li>
@@ -318,6 +318,7 @@ Note - I have not yet complete all the challenges.
 <li><a href="./Daily%20Targets/2026-12-07/">Dec 7, 2026</a> (116 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-08/">Dec 8, 2026</a> (144 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-09/">Dec 9, 2026</a> (261 Characters)</li>
+<li><a href="./Daily%20Targets/2026-12-14/">Dec 14, 2026</a> (129 Characters)</li>
 </ul>
 </details>
 </li>
