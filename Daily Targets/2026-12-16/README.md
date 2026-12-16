@@ -31,9 +31,9 @@ Challenge: <https://cssbattle.dev/play/cgq4W0qqi2TV7lAnuSYk>
   *{
     box-shadow:
     inset 1in 0,
-      79px -119px,
-      -119px 79px;
-    margin: -36 150 -4;
+      83q -126q,
+      -126q 83q;
+    margin: -35 150 -4;
     rotate:45deg;
   }
 }
@@ -52,9 +52,9 @@ Challenge: <https://cssbattle.dev/play/cgq4W0qqi2TV7lAnuSYk>
   *{
     box-shadow:
     inset 1in 0,
-      79px -119px,
-      -119px 79px;
-    margin: -36 150 -4;
+      83q -126q,
+      -126q 83q;
+    margin: -35 150 -4;
     rotate:45deg;
   }
 }
